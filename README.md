@@ -1,8 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Yash Beauty Parlour
+
+Luxury beauty salon website for Yash Beauty Parlour, Bareilly, Uttar Pradesh. 32+ years of expertise in bridal makeup, airbrush makeup, hair styling, skin treatments, and nail services.
 
 ## Getting Started
 
-First, run the development server:
+Copy `.env.example` to `.env.local` and configure:
+
+```bash
+cp .env.example .env.local
+```
+
+**Required for booking form email notifications (Nodemailer/SMTP):**
+- `BOOKING_EMAIL` - Email address to receive booking requests
+- `SMTP_HOST` - SMTP server (e.g., smtp.gmail.com)
+- `SMTP_PORT` - Usually 587 (TLS) or 465 (SSL)
+- `SMTP_USER` - Your email address
+- `SMTP_PASS` - App password (for Gmail, use an [App Password](https://support.google.com/accounts/answer/185833))
+
+Then run the development server:
 
 ```bash
 npm run dev
